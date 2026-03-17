@@ -16,10 +16,10 @@ public class HomeController {
         this.customerRepository = customerRepository;
     }
 
-    @GetMapping("/")
+   /*  @GetMapping("/")
     public String getIndex() {
         return "<b>SWE 304 PROJECT STUDY 1</b>";
-    }
+    } */
 
     @GetMapping("/customer")
     public String getCustomers(Model model) {
